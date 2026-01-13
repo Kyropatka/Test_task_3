@@ -1,0 +1,20 @@
+Create note
+curl -X POST http://localhost:8080/note -H "Content-Type: application/json" -d "{\"title\":\"My note\",\"text\":\"note is just a note\",\"tag\":\"BUSINESS\"}"
+
+Get notes list with pagination
+curl "http://localhost:8080/note/all?page=0&size=10"
+
+get text
+curl http://localhost:8080/note/text/<id>
+
+get stats
+curl http://localhost:8080/note/stats/<id>
+
+update note
+curl -X PATCH http://localhost:8080/note/update -H "Content-Type: application/json" -d "{\"id\":\"<id>\",\"title\":\"New title\"}"
+
+delete note
+curl -X DELETE http://localhost:8080/note/<id>
+
+692a2758d1cff0689dafd1d0
+curl -X DELETE http://localhost:8080/note/692a2758d1cff0689dafd1d0
